@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="10" fill="#2d1119"/>
+  <path d="M13 55V31a19 19 0 0 1 38 0v24z" fill="none" stroke="#c19a5b" stroke-width="1.6"/>
+  <path d="M19 51V31.5a13 13 0 0 1 26 0V51" fill="none" stroke="#c19a5b" stroke-width="0.8" opacity="0.55"/>
+  <text x="32" y="44" text-anchor="middle" fill="#e4cb9c" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-style="italic">DG</text>
+</svg>
